@@ -1,0 +1,126 @@
+
+:root 
+{
+    --maroon: #800000;
+    --maroon-dark: #4d0000;
+    --gold: #d4af37;
+    --bg-main: #f0f2f5;       
+    --card-bg: #ffffff;
+    --text-header: #1a1a1a;
+    --text-body: #4e5d6d;
+    --radius: 20px;          
+    --shadow: 0 8px 30px rgba(0,0,0,0.04);
+}
+
+
+body 
+{ 
+    background-color: var(--bg-main); 
+    font-family: 'Inter', system-ui, -apple-system, sans-serif; 
+    color: var(--text-body);
+    margin: 0; padding: 40px 20px;
+}
+
+.dashboard-grid 
+{ 
+    max-width: 1100px; 
+    margin: 0 auto; 
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 20px;
+}
+
+.tile 
+{
+    background: var(--card-bg);
+    padding: 24px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(0,0,0,0.02);
+    transition: transform 0.3s ease;
+}
+
+.tile:hover 
+{ 
+    transform: translateY(-5px); 
+}
+
+.tile-header 
+{ 
+    grid-column: span 3; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    background: linear-gradient(135deg, var(--maroon) 0%, var(--maroon-dark) 100%);
+    color: white;
+}
+
+.tile-header h2 
+{ 
+    margin: 0; 
+    font-weight: 800; 
+    letter-spacing: -1px; 
+    font-size: 1.8rem; 
+}
+
+.nav-pills 
+{ 
+    display: flex; 
+    gap: 8px; 
+}
+
+.nav-btn 
+{
+    padding: 8px 16px; 
+    border-radius: 12px; 
+    background: rgba(255,255,255,0.1);
+    color: white; 
+    text-decoration: none; 
+    font-weight: 600; 
+    font-size: 0.9rem;
+    backdrop-filter: blur(10px); 
+    transition: 0.3s;
+}
+
+.nav-btn:hover 
+{ 
+    background: var(--gold); 
+    color: var(--maroon); 
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.nav-btn-active 
+{
+    background-color: white !important;
+    color: #600000 !important;
+    font-weight: 800;
+}
+
+.tile-sale 
+{ 
+    grid-column: span 2; 
+}
+
+.tile-sale h3 
+{ 
+    color: var(--maroon); 
+    margin-top: 0; 
+}
+
+.sale-input-group 
+{ 
+    display: flex; 
+    gap: 12px; 
+    margin-top: 15px; 
+}
+
+input, select 
+{
+    background: #f8f9fa; 
+    border: 1px solid #e9ecef; 
+    padding: 12px;
+    border-radius: 12px; 
+    flex: 1; 
+    font-family: inherit; 
+    outline: none;
+}
